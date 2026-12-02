@@ -37,5 +37,9 @@ def terjemahan_offline():
         hasil = argostranslate.translate.translate(teks, dari_bahasa, ke_bahasa)
         print(f"Hasil (EN): {hasil}")
 
+        hasil = argostranslate.translate.translate(teks, dari_bahasa, ke_bahasa)
+        print(f"Hasil (EN): {hasil}")
+        print(f"Info: {len(teks)} karakter diterjemahkan.")  # BARU
+        
 if __name__ == "__main__":
     terjemahan_offline()
