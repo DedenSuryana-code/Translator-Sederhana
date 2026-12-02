@@ -1,6 +1,6 @@
-# Penerjemah Teks Offline dengan Python
+# TRANSLATOR SEDERHANA
 
-Program penerjemah bahasa berbasih Python yang berjalan sepenuhnya secara **offline** menggunakan library `argostranslate`. Dirancang agar bebas dari batasan *rate-limit* API, tidak membutuhkan kuota internet setelah instalasi awal, dan menjaga privasi teks.
+Program translator bahasa berbasih Python yang berjalan sepenuhnya secara **offline** menggunakan library `argostranslate`. Dirancang agar bebas dari batasan *rate-limit* API, tidak membutuhkan kuota internet setelah instalasi awal, dan menjaga privasi teks.
 
 ## Fitur Utama
 * **100% Offline:** Tidak memerlukan koneksi internet saat menerjemahkan.
